@@ -8,9 +8,11 @@ Each entry in `index.json` has a stable `id`, a revision-pinned HTTPS download
 URL, exact byte size, and SHA-256 checksum. The app verifies both before making
 a download available to Agents. Keep old IDs stable when updating the catalog.
 
-The first two entries are single-file text-only models from ggml-org. Their
-listed context sizes are conservative Cuebo runtime settings, not claims about
-the upstream models' maximum context windows. Tool-use quality must be checked
-on a real device; catalog inclusion alone does not guarantee it.
+All three entries are single-file text-only models from ggml-org. Qwen lists a
+native 32,768-token context for each. `nativeContextTokens` records that model
+capability, while `contextTokens` records Cuebo's conservative runtime setting
+(4,096 or 8,192 tokens). The iOS runtime currently caps context at 8,192 tokens.
+Tool-use quality must be checked on a real device; catalog inclusion alone does
+not guarantee it.
 
 Run `python3 validate.py` before publishing catalog changes.
