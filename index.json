@@ -26,6 +26,19 @@
       "contextTokens": 8192,
       "maxOutputTokens": 2048,
       "supportsImageInput": false
+    },
+    {
+      "id": "qwen3-4b-q4km",
+      "name": "Qwen3 4B · 4-bit",
+      "summary": "较大的中文离线模型，下载约 2.5 GB；运行需要更多可用内存。",
+      "fileName": "Qwen3-4B-Q4_K_M.gguf",
+      "url": "https://huggingface.co/ggml-org/Qwen3-4B-GGUF/resolve/2f3b082b1356a6123f7ed71e65aea340da25d53c/Qwen3-4B-Q4_K_M.gguf",
+      "source": "https://huggingface.co/ggml-org/Qwen3-4B-GGUF",
+      "sizeBytes": 2497280640,
+      "sha256": "ab27b9bfa375a178d6cba48f3ad892b94b7739659dcc7aae8058ce0ffed6b328",
+      "contextTokens": 8192,
+      "maxOutputTokens": 2048,
+      "supportsImageInput": false
     }
   ]
 }
